@@ -1,10 +1,20 @@
 # Cross-Platform Governance Preset
 
-<!-- current-package: 0.2.6 -->
+<!-- current-package: 0.2.7 -->
 
-Paketkennung: **v0.2.6**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.2.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+**Start aus dem ausgelieferten Paket / Packaged startup**
 
-<span lang="en">Package identity: v0.2.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+Übernimm die Beispiele aus dem fertigen Handbuch. Starte das ausgelieferte Paket je unterstützter Umgebung mit frischem Benutzerprofil aus einem anderen Ordner, auch mit Leerzeichen im Pfad. Belege Startordner, aufgelöste Laufzeit, geladene Komponenten, Soll- und Istausgabe, Fehlerkorrektur und Beenden. Ein fehlgeschlagener Start bleibt ein Fehler.
+
+<span lang="en">Copy examples from the final manual. In each supported environment launch the delivered package under a fresh user profile from an unrelated working directory, including a path with spaces. Record the resolved runtime, loaded components, expected and actual output, recovery and exit. Failure to start is a failure.</span>
+
+DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
+
+EN: Use the installation example after publication is verified.
+
+Paketkennung: **v0.2.7**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.2.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+
+<span lang="en">Package identity: v0.2.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.2.4-validation.md).
 
@@ -164,7 +174,7 @@ platforms and supported shells, and clear documentation locations.*
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-cross-platform-governance/archive/refs/tags/v0.2.6.zip --priority 50
+specify preset add --from https://github.com/hindermath/spec-kit-preset-cross-platform-governance/archive/refs/tags/v0.2.7.zip --priority 50
 specify preset info cross-platform-governance
 ```
 
