@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: cross-platform-governance
 
-<!-- current-package: 0.2.7 -->
+<!-- current-package: 0.2.8 -->
 
-Paketkennung: **v0.2.7**. [Vorbereitung und Veröffentlichungsgrenze](release-0.2.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.2.8**. [Vorbereitung und Veröffentlichungsgrenze](release-0.2.8-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.2.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.2.8. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.2.4-validation.md).
 
