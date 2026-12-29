@@ -104,6 +104,19 @@ EN: Copy examples from the final manual. In each supported environment launch th
 - [ ] DE: Paketprüfsumme · Plattform · Shell · Verzeichniswechsel · Befehl · Start · Ergebnis · Exitcode. Fehlt bei unverändertem Starter eine Bibliothek, muss die Startprüfung fehlschlagen. Danach mit vollständigem Paket wiederholen.
 - [ ] EN: Package digest · platform · shell · directory change · command · launch · output · exit code. Removing a required library in a test copy must fail startup even with an unchanged launcher. Repeat with the complete package.
 
+## Ausführungsumgebung / Execution environment
+
+DE: Belege pro Ziel den Host oder Gast, Betriebssystem, Architektur, Shell, Arbeitsordner,
+aufgelöste Build-Werkzeuge, aktive Laufzeit, tatsächliche Ausgabepfade und erforderliche
+Umgebungsvariablen ohne Geheimnisse. Prüfe das erzeugte Paket aus einem frischen
+Benutzerkontext. Vergleiche nach Wiederaufnahme die Bindung. Abweichungen vor Produkttests
+klären und betroffene Starts wiederholen.
+
+EN: For each target record host or guest, OS, architecture, shell, working directory,
+resolved build tools, active runtime, actual output paths and required environment variables
+without secrets. Launch the built package in a fresh user context. Compare bindings after
+resume. Resolve drift before product testing and repeat affected launches.
+
 ## Nutzungshilfe / Reader help
 
 DE: Dieselbe fachliche Funktion auf benannten Plattformen prüfen, ohne nicht ausgeführte Tests zu behaupten. Diese Vorlage ist ein auszufüllender Starter, kein bestandener Nachweis. Vorhandene passende Evidence weiterverwenden.
