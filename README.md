@@ -323,3 +323,21 @@ run.*
 ## License
 
 MIT. See `LICENSE`.
+
+## Einsatz und Feldtests / Practical use and field testing
+
+- **Praktischer Einsatz** — [TinyCalc][practice-1] und [absdd-image-sandbox][practice-2] führen v0.2.6 als aktiviert.
+- **Feldtest** — [Szenario A][practice-field] (`NotCovered`) mit C# auf macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Der Lauf fand auf einem einzigen Betriebssystem statt.
+- **Kontinuierliche Verbesserung** — Nach abweichenden Ergebnissen sollen Paketstart und geladene Bibliotheken je Plattform verglichen werden. [Gegenproben im Runbook][practice-next-de]
+- **Aussagegrenzen** — Die Register belegen die Installation. Szenario A nennt keine getestete Preset-Version. Der Vergleich mit Linux und Windows fehlt.
+
+- **Practical use** — [TinyCalc][practice-1] and [absdd-image-sandbox][practice-2] list v0.2.6 as enabled.
+- **Field testing** — [Scenario A][practice-field] (`NotCovered`) with C# on macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. The run covered a single operating system.
+- **Continuous improvement** — After results diverged, compare package startup and loaded libraries on each platform. [Runbook follow-up checks][practice-next-en]
+- **Evidence boundaries** — The registries establish installation. Scenario A does not identify the tested preset version. Comparison with Linux and Windows remains open.
+
+[practice-1]: https://github.com/hindermath/TinyCalc/blob/ccdd4c7e485866bc1f71e9214739cac19cf354e2/.specify/presets/.registry
+[practice-2]: https://github.com/hindermath/absdd-image-sandbox/blob/6b9d216d52f3e45bab8395c3b4827d6807e79c5e/.specify/presets/.registry
+[practice-field]: https://github.com/hindermath/home-baseline/blob/13e2a2aea8d8a602f99ba8fcbbebb72129aa4f6b/docs/runbooks/preset-e2e/evidence/scenario-a-mac-b-csharp.md#evidence-coverage-limits
+[practice-next-de]: https://github.com/hindermath/home-baseline/blob/aee99015dae1104203b55abf166aa67f89993fd1/docs/runbooks/preset-e2e/README.md#gegenproben-aus-dem-gemeinsamen-ac-lauf
+[practice-next-en]: https://github.com/hindermath/home-baseline/blob/aee99015dae1104203b55abf166aa67f89993fd1/docs/runbooks/preset-e2e/README.md#follow-up-checks-from-the-joint-ac-run
