@@ -1,6 +1,6 @@
 # Cross-Platform Governance
 
-<!-- current-package: 0.2.7 -->
+<!-- current-package: 0.2.8 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,13 @@ Vergleiche, wie sich dieselbe Aufgabe auf verschiedenen Betriebssystemen verhäl
 
 ## Einstieg / Getting started
 
-**v0.2.7** · Spec Kit `>=0.8.0` · Priorität / Priority **50**
+**v0.2.8** · Spec Kit `>=0.8.0` · Priorität / Priority **50**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info cross-platform-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases/tag/v0.2.7) · [Versionshinweise v0.2.7](docs/release-0.2.7-validation.md) · [Früherer Nachweis v0.2.4](docs/release-0.2.4-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases/tag/v0.2.8) · [Versionshinweise v0.2.8](docs/release-0.2.8-validation.md) · [Früherer Nachweis v0.2.4](docs/release-0.2.4-validation.md)
 
 **English**
 
@@ -34,7 +34,7 @@ Earlier changes apply to the versions named there. Your installation may differ 
 
 <span lang="en">Copy examples from the final manual. In each supported environment launch the delivered package under a fresh user profile from an unrelated working directory, including a path with spaces. Record the resolved runtime, loaded components, expected and actual output, recovery and exit. Failure to start is a failure.</span>
 
-Version: `0.2.7`
+Version: `0.2.8`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `50`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -174,7 +174,7 @@ platforms and supported shells, and clear documentation locations.*
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-cross-platform-governance/archive/refs/tags/v0.2.7.zip --priority 50
+specify preset add --from https://github.com/hindermath/spec-kit-preset-cross-platform-governance/archive/refs/tags/v0.2.8.zip --priority 50
 specify preset info cross-platform-governance
 ```
 
