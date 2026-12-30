@@ -1,10 +1,10 @@
 # Cross-Platform Governance – User guide
 
-<!-- current-package: 0.2.8 -->
+<!-- current-package: 0.2.9 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.2.8** · [Release](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases/tag/v0.2.8) · [Version notes v0.2.8](release-0.2.8-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
+**v0.2.9** · [Release](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases) · [Version notes v0.2.9](release-0.2.9-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info cross-platform-governance
 specify preset resolve script-parity-checklist-template
 ~~~
 
-Expect `info` to show `cross-platform-governance` at v0.2.8. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `cross-platform-governance` at v0.2.9. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
