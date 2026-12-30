@@ -1,6 +1,32 @@
-# Cross-Platform Governance Preset
+# Cross-Platform Governance
 
 <!-- current-package: 0.2.8 -->
+
+[Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
+
+Vergleiche, wie sich dieselbe Aufgabe auf verschiedenen Betriebssystemen verhält.
+
+<a id="preset-start"></a>
+
+## Einstieg / Getting started
+
+**v0.2.8** · Spec Kit `>=0.8.0` · Priorität / Priority **50**
+
+1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
+2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info cross-platform-governance` mit der [Paketbeschreibung](preset.yml).
+3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
+
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases/tag/v0.2.8) · [Versionshinweise v0.2.8](docs/release-0.2.8-validation.md) · [Früherer Nachweis v0.2.4](docs/release-0.2.4-validation.md)
+
+**English**
+
+Compare how the same task works on different operating systems. Start in the project folder containing `.specify`. Check `specify preset list` before installing. [Follow the English instructions](README.EN.md) or [try the example](docs/user-guide.EN.md#example).
+
+## Technische Referenz / Technical reference
+
+Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand. Das Paket und die installierte Version können voneinander abweichen.
+
+Earlier changes apply to the versions named there. Your installation may differ from this package.
 
 **Start aus dem ausgelieferten Paket / Packaged startup**
 
@@ -8,35 +34,7 @@
 
 <span lang="en">Copy examples from the final manual. In each supported environment launch the delivered package under a fresh user profile from an unrelated working directory, including a path with spaces. Record the resolved runtime, loaded components, expected and actual output, recovery and exit. Failure to start is a failure.</span>
 
-DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
-
-EN: Use the installation example after publication is verified.
-
-Paketkennung: **v0.2.8**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.2.8-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
-
-<span lang="en">Package identity: v0.2.8. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
-
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.2.4-validation.md).
-
-Der unten verlinkte Basispaket-Nachweis bleibt historisch; dieses Paket nimmt die Quellenkorrekturen als neue Version auf.
-
-<span lang="en">The linked base-package evidence remains historical; this package includes the source corrections as a new version.</span>
-
-**Leserpfad / Reader path:** [Deutsch: Einstieg, Begriffe und Fehlerhilfe](docs/user-guide.md) · [English: start, terms and troubleshooting](docs/user-guide.EN.md).
-
-Historisches Basispaket **v0.2.4**. Der [Release-Stand](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases) wird getrennt geprüft; ein Commit auf main ist noch keine Veröffentlichung oder Installation.
-
-*Historical base package v0.2.4. The release page records actual publication separately; a main-branch commit is not publication or installation.*
-
-
-Patch **0.2.4** liefert die verbesserte zweisprachige Einstiegs- und
-Kompositionsdokumentation. Verhalten und Berechtigungsgrenzen bleiben erhalten.
-[Release-Nachweis / Release record](docs/release-0.2.4-validation.md).
-
-*Patch 0.2.4 packages the improved bilingual getting-started and composition
-guide. Behavior and authority boundaries remain unchanged.*
-
-Version: `0.2.5`
+Version: `0.2.8`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `50`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -171,6 +169,8 @@ platforms and supported shells, and clear documentation locations.*
 
 ## Installation / Installation
 
+<a id="preset-install"></a>
+
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
@@ -186,6 +186,10 @@ specify preset info cross-platform-governance
 ```
 
 ### Empfohlene Kombination / Recommended Composition
+
+Diese Auswahl zeigt ein Beispiel. Prüfe die für dein Projekt festgelegten Presets.
+
+This is an example selection. Check the presets chosen for your project.
 
 | Priority | Preset |
 |---:|---|
