@@ -18,6 +18,11 @@ jobs:
         with:
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify launch records and offline inventories
+        run: python -B -m unittest discover -s tests -p test_execution.py -v
       - name: Reader paths and documentation negatives (offline)
         shell: pwsh
         run: |

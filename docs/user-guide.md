@@ -1,10 +1,10 @@
 # Cross-Platform Governance – Anleitung
 
-<!-- current-package: 0.2.9 -->
+<!-- current-package: 0.3.0 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.2.9** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases) · [Versionshinweise v0.2.9](release-0.2.9-validation.md) · [Früherer Nachweis v0.2.4](release-0.2.4-validation.md)
+**v0.3.0** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases) · [Versionshinweise v0.3.0](release-0.3.0-validation.md) · [Früherer Nachweis v0.2.4](release-0.2.4-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info cross-platform-governance
 specify preset resolve script-parity-checklist-template
 ~~~
 
-`info` soll `cross-platform-governance` in Version v0.2.9 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `cross-platform-governance` in Version v0.3.0 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 
@@ -102,3 +102,5 @@ Wähle die Vorlage, die du für deine Aufgabe brauchst. Nutze vorhandene Belege,
 Übernimm die Beispiele aus dem fertigen Handbuch. Starte das ausgelieferte Paket je unterstützter Umgebung mit frischem Benutzerprofil aus einem anderen Ordner, auch mit Leerzeichen im Pfad. Belege Startordner, aufgelöste Laufzeit, geladene Komponenten, Soll- und Istausgabe, Fehlerkorrektur und Beenden. Ein fehlgeschlagener Start bleibt ein Fehler.
 
 Paketprüfsumme · Plattform · Shell · Verzeichniswechsel · Befehl · Start · Ergebnis · Exitcode. Fehlt bei unverändertem Starter eine Bibliothek, muss die Startprüfung fehlschlagen. Danach mit vollständigem Paket wiederholen.
+
+**v0.3.0** Prüfe vor dem Einsatz die Paketablage, die gestartete Datei und die wirksamen Optionen.
