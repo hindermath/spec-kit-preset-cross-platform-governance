@@ -53,6 +53,14 @@ class Execution(unittest.TestCase):
             self.validate(False)
             path.write_bytes(b'demo')
 
+    def test_absolute_and_traversal(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            outside = Path(tmp).resolve() / 'original'
+            outside.write_bytes(b'demo')
+            for path in (str(outside), '../original', '/tmp/original', 'C:/original', '//host/share/file'):
+                self.plan['originals'] = {path:self.plan['sha256']}
+                self.validate(False)
+
     def test_contract(self):
         for key, value in [('cache','default'), ('args',['-File','-NoProfile']),('exit',1),
                            ('args',['-NoLogo','-File','demo']),('origin','substitute'),

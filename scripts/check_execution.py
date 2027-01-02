@@ -24,10 +24,10 @@ def load(path, digest):
 
 
 def file_digest(root, path):
-    check(type(path) is str and path and '\\' not in path and ':' not in path and
+    check(type(path) is str and path and not Path(path).is_absolute() and '\\' not in path and ':' not in path and
           all(segment not in ('', '.', '..') for segment in path.split('/')), "relative path required")
     target = root / path
-    check(target.resolve(strict=True) == target and target.is_file(), "missing or linked file")
+    check(target.is_relative_to(root) and target.resolve(strict=True) == target and target.is_file(), "missing or linked file")
     digest = hashlib.sha256()
     with target.open('rb') as stream:
         for chunk in iter(lambda: stream.read(1024 * 1024), b''):

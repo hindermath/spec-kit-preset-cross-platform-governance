@@ -2,6 +2,11 @@
 
 ## Deutsch
 
+Öffne im Projekt `.specify/presets/cross-platform-governance`.
+Prüfe, ob die gewählte Startdatei und `scripts/check_execution.py` vorhanden
+sind. Fehlt eine Datei, halte an und vergleiche die Installation mit dem
+veröffentlichten Archiv. Starte die Datei direkt über ihren Pfad.
+
 Starte im Ordner des installierten Presets mit Python ab 3.11. Lass die beiden
 JSON-Dateien und ihre Prüfsummen getrennt bestätigen. Die Aufzeichnung muss
 im Prozess erfolgen, der das Programm wirklich startet. Geheimnisse gehören
@@ -30,6 +35,11 @@ Strukturen. Der Prüfer vergleicht Dateien und Protokoll. Prüfe vor dem Neubau
 die Originale separat, damit der Neubau keinen Verlust überdeckt.
 
 ## English
+
+Run the wrappers as files from `.specify/presets/cross-platform-governance` in
+your project. Check that the selected wrapper and `scripts/check_execution.py`
+are present before use. If missing, stop and check the package against the
+release archive. No script resolution by name is needed.
 
 Start in the installed preset folder with Python 3.11 or later. Have the two
 JSON files and their digests confirmed independently. The launching process
