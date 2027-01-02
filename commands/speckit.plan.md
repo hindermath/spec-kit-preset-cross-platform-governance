@@ -40,3 +40,29 @@ EN: Check the same functional behaviour on named platforms without claiming unpe
 Keep technical field names and states unchanged; never alter them just to pass.
 See the [English reader path](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/blob/main/docs/user-guide.EN.md)
 for introduction, terms, example, result and troubleshooting.
+
+## Ausführungsbelege / Execution evidence
+
+DE: Lege vor dem Bau fest, welche Originale, Paketversionen und zusätzlichen
+Archive spätere Prüfungen benötigen. Prüfe sie im tatsächlich gewählten
+Arbeitsordner ohne Netzwerk. Halte fehlende Werkzeuge, falsche Suchpfade und
+Compilerfehler getrennt fest. Übernimm erst nach dem Test die Bauausgabe ins
+Paket. Erfasse beim Start die aufgelöste Datei und die tatsächlich übergebenen
+Argumente. Vergleiche sie mit dem Auftrag. Im ausgelieferten Preset ab
+`scripts/` das Werkzeug `Test-ExecutionEvidence.ps1` oder
+`Test-ExecutionEvidence.sh` mit fünf Argumenten verwenden. Diese sind der
+gemeinsame Stammordner, der Auftrag, dessen SHA-256, das unabhängige
+Laufprotokoll und dessen SHA-256. Der Prüfer liest nur und braucht Python ab
+3.11. Siehe [Format und Grenzen](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/blob/main/docs/execution.md).
+Fehlende Pflichtbelege vor Übergabe beheben. Ein Textbeispiel beweist keinen Start.
+
+EN: Before building, identify originals, lock files and additional archives
+for later checks. Verify them offline in the selected workspace. Record tool
+absence, lookup errors and compiler failures separately. Copy the build output
+to the package after testing. Record the resolved file and actual arguments at
+launch. Compare them against the plan. From the installed preset run
+`scripts/Test-ExecutionEvidence.ps1` or `scripts/Test-ExecutionEvidence.sh`
+with the evidence root, plan, plan SHA-256, independent run record and its
+SHA-256. The read-only check needs Python 3.11 or later.
+See [format and limits](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/blob/main/docs/execution.md).
+Resolve missing required evidence before handoff. A text example cannot prove execution.

@@ -1,13 +1,13 @@
 {
   "id": "cross-platform-governance",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "priority": 50,
   "readers": [
     "docs/user-guide.md",
     "docs/user-guide.EN.md",
     "docs/documentation-closeout.md"
   ],
-  "sourceBaseCommit": "e13706cf757fe54ee202273422a52e09c11cf45b",
+  "sourceBaseCommit": "df7c21822ac2c2afc350278180719e1ce667d3bf",
   "preserveHistoricalEvidence": true,
   "publicationEvidenceVersion": "0.2.4"
 }

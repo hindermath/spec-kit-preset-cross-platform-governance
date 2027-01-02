@@ -1,0 +1,14 @@
+.TH TEST-EXECUTIONEVIDENCE 1
+.SH NAME
+Test-ExecutionEvidence.sh \- Ausführung belegen / verify execution evidence
+.SH SYNOPSIS
+.B bash scripts/Test-ExecutionEvidence.sh
+ROOT PLAN PLAN_SHA256 RUN RUN_SHA256
+.SH DESCRIPTION
+Liest zwei unabhängig bestätigte JSON-Dateien und prüft die Dateien unter ROOT.
+Keine Programmausführung. Python 3.11 oder neuer ist erforderlich.
+.PP
+Reads two independently pinned JSON files and verifies files under ROOT.
+No command is executed. Requires Python 3.11 or later.
+.SH EXIT STATUS
+0 geprüft / verified, 1 gesperrt / blocked, 2 Aufruffehler / usage error.

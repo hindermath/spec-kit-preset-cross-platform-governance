@@ -22,7 +22,7 @@
       "priority": 40
     },
     "cross-platform-governance": {
-      "version": "0.2.9",
+      "version": "0.3.0",
       "priority": 50
     },
     "agent-parity-governance": {

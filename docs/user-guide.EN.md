@@ -1,10 +1,10 @@
 # Cross-Platform Governance – User guide
 
-<!-- current-package: 0.2.9 -->
+<!-- current-package: 0.3.0 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.2.9** · [Release](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases) · [Version notes v0.2.9](release-0.2.9-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
+**v0.3.0** · [Release](https://github.com/hindermath/spec-kit-preset-cross-platform-governance/releases) · [Version notes v0.3.0](release-0.3.0-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info cross-platform-governance
 specify preset resolve script-parity-checklist-template
 ~~~
 
-Expect `info` to show `cross-platform-governance` at v0.2.9. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `cross-platform-governance` at v0.3.0. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
@@ -102,3 +102,5 @@ These names identify available starters; they are not an instruction to create e
 Copy examples from the final manual. In each supported environment launch the delivered package under a fresh user profile from an unrelated working directory, including a path with spaces. Record the resolved runtime, loaded components, expected and actual output, recovery and exit. Failure to start is a failure.
 
 Package digest · platform · shell · directory change · command · launch · output · exit code. Removing a required library in a test copy must fail startup even with an unchanged launcher. Repeat with the complete package.
+
+**v0.3.0** Before use check the package cache, the launched file and the effective arguments.
